@@ -1,11 +1,11 @@
 # Joe Wong · Research
 
-The data and Python behind my work at [wsjwong.com](https://wsjwong.com/). Open a CSV to explore the numbers, or run the analysis to check how I got them.
+Explore the numbers behind my writing at [wsjwong.com](https://wsjwong.com/). Each study starts with the findings. You can read the tables here or open the CSVs in a spreadsheet.
 
 | Study | What I found | Explore |
 | --- | --- | --- |
-| [UK entry-level jobs](uk-entry-level-jobs/) | The UK had an estimated 10.6% more IT professionals in 2025 than in 2022, but 19.7% fewer under 25. | [Employment](uk-entry-level-jobs/results.csv) · [Hiring](uk-entry-level-jobs/data/hiring.csv) · [Code](uk-entry-level-jobs/analysis.py) |
-| [Small UK businesses](uk-small-businesses/) | Small software firms barely changed in number over five years. Start in 2023 instead and the UK gained 2,530 in three years. | [615 industries](uk-small-businesses/results.csv) · [Trends](uk-small-businesses/trends.csv) · [Code](uk-small-businesses/analysis.py) |
+| [UK entry-level jobs](https://github.com/wsjwong/research/tree/main/uk-entry-level-jobs#readme) | The UK had an estimated 10.6% more IT professionals in 2025 than in 2022, but 19.7% fewer under 25. | [Employment](uk-entry-level-jobs/results.csv) · [Hiring](uk-entry-level-jobs/data/hiring.csv) |
+| [Small UK businesses](https://github.com/wsjwong/research/tree/main/uk-small-businesses#readme) | The UK had about as many small software firms in 2026 as in 2021. But it gained 2,530 between 2023 and 2026. | [615 industries](uk-small-businesses/results.csv) · [Trends](uk-small-businesses/trends.csv) |
 
 ## Reproduce the results
 
