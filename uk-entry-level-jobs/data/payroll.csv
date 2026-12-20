@@ -1,0 +1,33 @@
+table,december,industry,age,age_total,female,male
+2,2022,All industries (age only),18 to 24,3762500,,
+2,2022,All industries (age only),35 to 49,10250700,,
+2,2023,All industries (age only),18 to 24,3758900,,
+2,2023,All industries (age only),35 to 49,10463300,,
+2,2024,All industries (age only),18 to 24,3738100,,
+2,2024,All industries (age only),35 to 49,10596700,,
+2,2025,All industries (age only),18 to 24,3755700,,
+2,2025,All industries (age only),35 to 49,10635600,,
+3,2022,All industries (age and sex),18 to 24,,1925700,1828300
+3,2022,All industries (age and sex),35 to 49,,5177600,5063600
+3,2023,All industries (age and sex),18 to 24,,1923000,1831300
+3,2023,All industries (age and sex),35 to 49,,5303800,5152900
+3,2024,All industries (age and sex),18 to 24,,1904300,1831500
+3,2024,All industries (age and sex),35 to 49,,5384100,5209100
+3,2025,All industries (age and sex),18 to 24,,1905000,1850700
+3,2025,All industries (age and sex),35 to 49,,5416900,5218600
+12,2022,Accommodation and food services,18 to 24,,341500,288100
+12,2022,Accommodation and food services,35 to 49,,273100,273700
+12,2023,Accommodation and food services,18 to 24,,347600,301400
+12,2023,Accommodation and food services,35 to 49,,274700,278200
+12,2024,Accommodation and food services,18 to 24,,351600,306100
+12,2024,Accommodation and food services,35 to 49,,278700,280900
+12,2025,Accommodation and food services,18 to 24,,356000,310600
+12,2025,Accommodation and food services,35 to 49,,274100,273300
+13,2022,Information and communication,18 to 24,,47500,74400
+13,2022,Information and communication,35 to 49,,171400,349800
+13,2023,Information and communication,18 to 24,,42600,64400
+13,2023,Information and communication,35 to 49,,173300,346700
+13,2024,Information and communication,18 to 24,,38300,55700
+13,2024,Information and communication,35 to 49,,173000,340000
+13,2025,Information and communication,18 to 24,,35200,50100
+13,2025,Information and communication,35 to 49,,173400,333300
