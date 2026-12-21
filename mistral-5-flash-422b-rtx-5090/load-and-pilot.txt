@@ -1,0 +1,28 @@
+2026-12-20T23:11:20Z load 133120 mtp True free_MiB 32138
+2026-12-20T23:11:20Z tqserve: WARN --exact on with this engine has no exact path yet: it runs its approximate path (the asked option wins)
+2026-12-20T23:11:39Z tqserve: nemochonk: out of memory for MoE expert banks (reduce --context or add --split layer)
+2026-12-20T23:11:39Z result 133120 True VRAM
+2026-12-20T23:11:39Z load 8192 mtp True free_MiB 32138
+2026-12-20T23:11:40Z tqserve: WARN --exact on with this engine has no exact path yet: it runs its approximate path (the asked option wins)
+2026-12-20T23:11:51Z tqserve: nemochonk: out of memory for MoE expert banks (reduce --context or add --split layer)
+2026-12-20T23:11:52Z result 8192 True VRAM
+2026-12-20T23:11:52Z load 133120 mtp False free_MiB 32138
+2026-12-20T23:11:52Z tqserve: WARN --exact on with this engine has no exact path yet: it runs its approximate path (the asked option wins)
+2026-12-20T23:12:04Z tqserve: nemochonk: out of memory for MoE expert banks (reduce --context or add --split layer)
+2026-12-20T23:12:04Z result 133120 False VRAM
+2026-12-20T23:12:04Z load 8192 mtp False free_MiB 32138
+2026-12-20T23:12:05Z tqserve: WARN --exact on with this engine has no exact path yet: it runs its approximate path (the asked option wins)
+2026-12-20T23:12:16Z tqserve: nemochonk: out of memory for MoE expert banks (reduce --context or add --split layer)
+2026-12-20T23:12:16Z result 8192 False VRAM
+2026-12-20T23:21:58Z load 133120 mtp False free_MiB 32138
+2026-12-20T23:22:17Z nemochonk: blocks 0..51: tight VRAM, prefill chunk 64
+2026-12-20T23:22:17Z nemochonk: blocks 0..51: shared bank 112 MiB vs 4016 MiB all resident, top-K 10
+2026-12-20T23:22:30Z nemochonk: blocks 0..51, pinned host expert tier 130/130 chunks (5850 blocks, 63.73 GiB, copy-back)
+2026-12-20T23:23:32Z first_visible_s 4.41
+2026-12-20T23:24:20Z engine {'prompt_n': 46, 'prompt_ms': 4408.529, 'prompt_per_second': 10.434, 'predicted_n': 128, 'predicted_ms': 48154.069, 'predicted_per_second': 2.637, 'draft_n': 0, 'draft_n_accepted': 0} visible_chunks 128
+2026-12-20T23:24:20Z after_first_visible_s 48.154 physical_read_GiB 56.561 MiB_per_token 456.05 mean_GPU_pct 30.5
+2026-12-20T23:28:52Z first_visible_s 272.188
+2026-12-20T23:29:06Z engine {'prompt_n': 131126, 'prompt_ms': 272143.559, 'prompt_per_second': 481.827, 'predicted_n': 32, 'predicted_ms': 13757.62, 'predicted_per_second': 2.253, 'draft_n': 0, 'draft_n_accepted': 0} visible_chunks 32
+2026-12-20T23:29:06Z after_first_visible_s 13.758 physical_read_GiB 21.161 MiB_per_token 699.01 mean_GPU_pct 27.5
+2026-12-20T23:29:06Z sampled_peak_MiB 31898
+2026-12-20T23:29:07Z result 133120 False measured
